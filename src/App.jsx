@@ -4,7 +4,6 @@ import Services from "./components/Services";
 import StatsSection from "./components/StatsSection";
 import CaseStudies from "./components/CaseStudies";
 import WorkflowBuilder from "./components/WorkflowBuilder";
-import PerformanceDashboard from "./components/PerformanceDashboard";
 import LongTermSection from "./components/LongTermSection";
 import ProcessTabs from "./components/ProcessTabs";
 import Integrations from "./components/Integrations";
@@ -30,7 +29,6 @@ export default function App() {
         <StatsSection />
         <CaseStudies />
         <WorkflowBuilder />
-        <PerformanceDashboard />
         <LongTermSection />
         <ProcessTabs />
         <Integrations />
